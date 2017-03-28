@@ -1,3 +1,3 @@
 Welcome to the python_final_project wiki!
-* first step
+* _first_ step
 * second step
